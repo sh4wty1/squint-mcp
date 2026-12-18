@@ -6,6 +6,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-18
+
 ### Added
 
 - `authorStyles` in the result of `extract_tokens`: false when the page has no style of its own, no rule in a style sheet of the document or of an open shadow root and no `style` attribute. The summary then says that the values are the browser's defaults, so `Times New Roman`, `#efefef` and `13.333px` on an unstyled page no longer read as the tokens of a project. It describes the whole page, whatever `scope` is, and does not tell which values of a styled page are defaults: a default `<button>` on a page with some style is still reported. Every Capture reads it, one page script ([#36](https://github.com/sh4wty1/squint-mcp/issues/36)).
