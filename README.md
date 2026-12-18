@@ -1,5 +1,7 @@
 # Squint
 
+<!-- mcp-name: io.github.sh4wty1/squint-mcp -->
+
 Squint is an MCP server that examines a rendered web page by crossing what the browser reports (DOM/CSS) with what is actually painted (pixels), and reports the visual problems it finds without needing a baseline.
 
 It is built for coding agents that have just produced UI and need to know whether the page actually looks right: which element is broken, and what the evidence is.
